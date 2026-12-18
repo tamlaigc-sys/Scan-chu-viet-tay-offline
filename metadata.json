@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Quét",
+  "description": "Ứng dụng đa nền tảng quét tài liệu in, PDF kỹ thuật số và chữ viết tay tiếng Việt – tiếng Anh thành văn bản chỉnh sửa, lưu trữ theo chuyên mục và học chữ viết cá nhân hoạt động offline.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
